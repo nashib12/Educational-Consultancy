@@ -5,6 +5,7 @@ import Home from './Pages/Home'
 import Footer from './Components/Footer'
 import BackToTop from './Components/BackToTop'
 import WhatsappBtn from './Components/WhatsappBtn'
+import IntroductionPage from './Pages/IntroductionPage'
 
 function App() {
 
@@ -15,6 +16,7 @@ function App() {
   <Navbar />
     <Routes>
       <Route path='/' element={ <Home />} />
+      <Route path='/introduction' element={ <IntroductionPage />} />
     </Routes>
     <WhatsappBtn />
     <BackToTop />

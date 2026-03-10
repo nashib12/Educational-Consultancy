@@ -45,21 +45,21 @@ const Testimonial = () => {
   return (
     <>
         <section id="testimonials" className='py-6 md:py-12 border-b border-[#0F172A]'>
-            <div className='md:max-w-7xl mx-auto px-6 md:px-12 text-center'>    
-                <h2 className='text-3xl md:text-6xl tracking-wider md:leading-16 uppercase'>Our Student Testimonials</h2>
+            <div className='max-w-7xl mx-auto px-6 md:px-12 text-center'>    
+                <h2 className='text-3xl md:text-5xl tracking-wider md:leading-16 uppercase'>Our Student Testimonials</h2>
                 <p className='text-xl md:text-3xl tracking-wide mt-3'>What student say about <strong className='text-[#F59E0B]'>Oasis</strong>.</p>
                 <div className='mt-6 md:mt-12 overflow-hidden' ref={emblaRef}>
 
                 <div  className='flex'>
                     {studentList.map(student => {
                         const isActive = student.id - 1 === selectedIndex;
-                   return ( <div key={student.id} className='min-w-0 flex-[0_0_100%] md:flex-[0_0_33.333%] md:px-8  bg-[#F8FAFC] border-4 border-[#F8FAFC] rounded-xl h-110 w-full'>
-                        <div className={`overflow-hidden transition-all duration-700 ease-out will-change-transform ${isActive ? "scale-105" : "scale-90 blur-xs"} shadow-md`}>
+                   return ( <div key={student.id} className='min-w-0 flex-[0_0_100%] md:flex-[0_0_33.333%] md:px-8  bg-[#F8FAFC] border-4 border-[#F8FAFC] rounded-xl h-120 w-full'>
+                        <div className={`overflow-hidden transition-all duration-700 ease-out will-change-transform ${isActive ? "scale-105" : "scale-90 opacity-40"} shadow-md`}>
 
                         <div className='relative h-full px-4 py-6'>
-                            <img src={QuoteImg} alt={student.fName} className='h-12 w-12 object-contain absolute top-4 left-4' />
+                            <img src={QuoteImg} alt="Quote" className='h-12 w-12 object-contain absolute top-4 left-4' />
                             <div className='flex flex-col items-center justify-center'>
-                                <img src={student.img} alt="" className='rounded-full h-24 w-24 object-cover' />
+                                <img src={student.img} alt={student.fName} className='rounded-full h-24 w-24 object-cover' />
                                 <h3 className='text-xl'>{student.fName}</h3>
                                 <h4 className='text-[#F59E0B] text-lg'>{student.cName}</h4>
                                 <p className='text-justify mt-3'>Non laboris velit non elit ut dolor amet ut quis. Laboris voluptate nulla non aute nisi fugiat. Ad quis minim cillum labore ad officia ea exercitation cillum aliquip Lorem aliquip id et. Cupidatat proident fugiat est duis ut exercitation eu exercitation aliqua occaecat id.</p>
