@@ -2,10 +2,10 @@
 @import "tailwindcss";
 
 :root {
-  --color-primary-dark: #0f172a; /* Deep Navy - headings, navbar, footer */
-  --color-primary: #1e40af; /* Royal Blue - buttons, links, active states */
-  --color-accent: #f59e0b; /* Gold - highlights, badges, stats */
-  --color-background-light: #f8fafc; /* Soft Off-White - section backgrounds */
+  --color-primary-dark: #0f172a; 
+  --color-primary: #1e40af; 
+  --color-accent: #f59e0b; 
+  --color-background-light: #f8fafc; 
 }
 
 *,
